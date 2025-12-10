@@ -1,0 +1,157 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram name="Страница — 1" id="U2XZioTIbQVCgcLO8LWo">
+    <mxGraphModel dx="1733" dy="1183" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-1" value="MES UI (Browser)" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="150" height="1249" as="geometry" />
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-2" value="MES API" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" vertex="1" parent="1">
+          <mxGeometry x="504" y="20" width="150" height="1249" as="geometry" />
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-3" value="Redis Cache" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" vertex="1" parent="1">
+          <mxGeometry x="943" y="20" width="150" height="1249" as="geometry" />
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-4" value="MES DB" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" vertex="1" parent="1">
+          <mxGeometry x="1143" y="20" width="150" height="1249" as="geometry" />
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-5" value="alt" style="shape=umlFrame;dashed=1;pointerEvents=0;dropTarget=0;strokeColor=#B3B3B3;height=20;width=30" vertex="1" parent="1">
+          <mxGeometry x="84" y="268" width="1145" height="456" as="geometry" />
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-6" value="[Cache hit]" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="nfgPkJHZX5k-QMViOVlV-5">
+          <mxGeometry x="30" width="1115" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-7" value="[Cache miss]" style="shape=line;dashed=1;whiteSpace=wrap;verticalAlign=top;labelPosition=center;verticalLabelPosition=middle;align=center;strokeColor=#B3B3B3;" vertex="1" parent="nfgPkJHZX5k-QMViOVlV-5">
+          <mxGeometry y="155" width="1145" height="4" as="geometry" />
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-8" value="" style="shape=umlFrame;dashed=1;pointerEvents=0;dropTarget=0;strokeColor=#B3B3B3;height=20;width=0" vertex="1" parent="1">
+          <mxGeometry x="60" y="95" width="1193" height="639" as="geometry" />
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-9" value="" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="nfgPkJHZX5k-QMViOVlV-8">
+          <mxGeometry width="1193" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-10" value="" style="shape=umlFrame;dashed=1;pointerEvents=0;dropTarget=0;strokeColor=#B3B3B3;height=20;width=0" vertex="1" parent="1">
+          <mxGeometry x="60" y="744" width="1193" height="430" as="geometry" />
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-11" value="" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="nfgPkJHZX5k-QMViOVlV-10">
+          <mxGeometry width="1193" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-12" value="GET /orders?status=ACTIVE&amp;page=1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-1" target="nfgPkJHZX5k-QMViOVlV-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="346" y="196" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-13" value="GET list:ACTIVE:page:1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-2" target="nfgPkJHZX5k-QMViOVlV-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="807" y="248" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-14" value="Orders list" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-3" target="nfgPkJHZX5k-QMViOVlV-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="810" y="346" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-15" value="Orders list (from cache)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-2" target="nfgPkJHZX5k-QMViOVlV-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="349" y="398" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-16" value="not found" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-3" target="nfgPkJHZX5k-QMViOVlV-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="810" y="496" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-17" value="SELECT orders WHERE status in (...) ORDER BY created_at LIMIT ..." style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-2" target="nfgPkJHZX5k-QMViOVlV-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="907" y="548" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-18" value="Orders list" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-4" target="nfgPkJHZX5k-QMViOVlV-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="910" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-19" value="SET list:ACTIVE:page:1 = Orders list (TTL=30s)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-2" target="nfgPkJHZX5k-QMViOVlV-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="807" y="652" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-20" value="Orders list (from DB)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-2" target="nfgPkJHZX5k-QMViOVlV-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="349" y="704" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-21" value="POST /orders/{id}/status (e.g. MANUFACTURING_STARTED)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-1" target="nfgPkJHZX5k-QMViOVlV-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="346" y="845" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-22" value="UPDATE orders SET status=... WHERE id=..." style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-2" target="nfgPkJHZX5k-QMViOVlV-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="907" y="897" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-23" value="OK" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-4" target="nfgPkJHZX5k-QMViOVlV-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="910" y="949" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-24" value="DEL order:{id}" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-2" target="nfgPkJHZX5k-QMViOVlV-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="807" y="1050" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-25" value="DEL list:ACTIVE:* (или маркировка как устаревших)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-2" target="nfgPkJHZX5k-QMViOVlV-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="807" y="1102" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-26" value="200 OK (status changed)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="nfgPkJHZX5k-QMViOVlV-2" target="nfgPkJHZX5k-QMViOVlV-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="349" y="1154" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-27" value="Чтение списка заказов для дашборда" style="fillColor=#ffff88;strokeColor=#9E916F;" vertex="1" parent="1">
+          <mxGeometry x="70" y="115" width="1173" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-28" value="Изменение статуса заказа" style="fillColor=#ffff88;strokeColor=#9E916F;" vertex="1" parent="1">
+          <mxGeometry x="70" y="764" width="1173" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="nfgPkJHZX5k-QMViOVlV-29" value="Инвалидация кеша по ключу и статусу" style="fillColor=#ffff88;strokeColor=#9E916F;" vertex="1" parent="1">
+          <mxGeometry x="427" y="969" width="304" height="49" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
